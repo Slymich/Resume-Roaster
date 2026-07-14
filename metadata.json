@@ -1,0 +1,6 @@
+{
+  "name": "Resume Roaster",
+  "description": "Let's cook your career choices. A resume roasting application that provides witty and constructive career feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
